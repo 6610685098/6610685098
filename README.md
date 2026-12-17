@@ -29,6 +29,4 @@
 </div>
 
 
-![Me](img/pfp.JPG)
-
 
